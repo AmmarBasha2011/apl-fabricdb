@@ -1,0 +1,20 @@
+{
+  "name": "fabricdb",
+  "package": "fabricdb",
+  "version": "1.0.0",
+  "title": "مكتبة fabricdb — مكتبة fabricdb للغة APL للغة APL",
+  "description": "مكتبة fabricdb للغة APL. كلمات عربية للغة APL تلف حزمة fabricdb.",
+  "entry": "fabricdb_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fabricdb"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fabricdb"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fabricdb"
+}
